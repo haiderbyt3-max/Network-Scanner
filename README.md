@@ -42,7 +42,7 @@ Network-Scanner/
 Clone the repository:
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+https://github.com/haiderbyt3-max/Network-Scanner
 ```
 
 Navigate to the project:
